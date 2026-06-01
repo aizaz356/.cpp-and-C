@@ -4,16 +4,16 @@ using namespace std;
 
 void second_function(int &v) {
     v = v + 10;
-    // cout << " - second function changed v to: " << v << endl;
-    // cout << " - address of v = " << &v << endl;
+    //cout << " - second function changed v to: " << v << endl;
+    //cout << " - address of v = " << &v << endl;
 }
 // ^-- BAD idea! Do not do this!
 
 
 void first_function(int v) {
     v = v + 10;
-    // cout << " - second function changed v to: " << v << endl;
-    // cout << " - address of v = " << &v << endl;
+    //cout << " - first function changed v to: " << v << endl;
+    //cout << " - address of v = " << &v << endl;
 }
 
 
@@ -40,6 +40,7 @@ void runner() {
 void test_array(int b[], int size) {
     cout << "Inner function ... " << endl;
     cout << "Address of b: " << b << endl;
+    //b[0] = 100;
     for (int i = 0; i < size; i++) 
         cout << b[i] << "  ";
     cout << endl;
