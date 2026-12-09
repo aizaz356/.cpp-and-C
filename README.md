@@ -2,7 +2,7 @@
 
 A collection of beginner-level **C and C++ programs** created for learning, practicing, and understanding core programming concepts.
 
-## 📚 Topics Covered
+## Topics Covered
 
 The repository includes examples and practice programs on:
 
@@ -15,7 +15,7 @@ The repository includes examples and practice programs on:
 - **References and Functions:** Pass-by-value, pass-by-reference, and passing arrays to functions.
 - **C++ Tutor Problems:** Additional exercises focused on pointers, arrays, and references.
 
-## 🗂️ Repository Structure
+## Repository Structure
 
 ```
 cpp-and-C/
@@ -41,7 +41,7 @@ cpp-and-C/
 
 *The repository may also contain compiled output files.*
 
-## ⚙️ Requirements
+## Requirements
 
 - A C/C++ compiler such as **GCC** or **G++**
 - A code editor or IDE, such as **Visual Studio Code**
@@ -54,7 +54,7 @@ sudo apt update
 sudo apt install build-essential
 ```
 
-## 🚀 How to Run
+## How to Run
 
 Clone the repository:
 
@@ -86,11 +86,11 @@ g++ pointers.cpp -o pointers
 
 > **Note:** Compile and run source files individually. Several files contain their own `main()` function, so compiling all `.cpp` files into one executable will cause a multiple-definition error. Some examples have their function calls commented out for practice; uncomment the relevant call in `main()` to run that example.
 
-## 🎯 Purpose
+## Purpose
 
 This repository is a personal learning collection for strengthening programming fundamentals through small examples and hands-on practice in C and C++.
 
-## 🤝 Contributions
+## Contributions
 
 Suggestions, corrections, and improvements are welcome. Feel free to open an issue or submit a pull request.
 
